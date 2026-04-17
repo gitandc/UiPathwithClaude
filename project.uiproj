@@ -1,0 +1,6 @@
+{
+  "Name": "UiPathwithClaude",
+  "ProjectType": "Process",
+  "Description": "This is a process build with the help of claude",
+  "MainFile": "Main.xaml"
+}
